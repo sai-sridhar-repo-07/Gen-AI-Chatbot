@@ -1,0 +1,26 @@
+[
+  {
+    "topic": "data_science",
+    "level": "beginner",
+    "question": "What is data science?",
+    "answer": "Data science is the practice of extracting insights from data using statistics, programming, and machine learning."
+  },
+  {
+    "topic": "machine_learning",
+    "level": "beginner",
+    "question": "What is machine learning?",
+    "answer": "Machine learning enables systems to learn patterns from data and make predictions without explicit rules."
+  },
+  {
+    "topic": "machine_learning",
+    "level": "intermediate",
+    "question": "What is overfitting?",
+    "answer": "Overfitting occurs when a model memorizes training data instead of learning general patterns."
+  },
+  {
+    "topic": "career",
+    "level": "beginner",
+    "question": "How do I become a data scientist?",
+    "answer": "Learn Python, statistics, machine learning, SQL, build projects, and practice real-world datasets."
+  }
+]

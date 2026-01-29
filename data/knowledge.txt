@@ -1,0 +1,3 @@
+This chatbot provides career guidance and AI learning advice.
+It is built using Python, FastAPI, embeddings, and a local LLM.
+It helps users understand skills required for AI roles.

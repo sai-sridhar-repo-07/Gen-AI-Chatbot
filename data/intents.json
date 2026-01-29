@@ -1,0 +1,6 @@
+{
+  "greeting": ["hi", "hello", "hey"],
+  "goodbye": ["bye", "see you"],
+  "career": ["career advice", "job guidance"],
+  "skills": ["what can you do", "your skills"]
+}
